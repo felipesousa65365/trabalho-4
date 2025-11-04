@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palmeiras - História, Títulos e Torcida</title>
+    <link rel="stylesheet" href="estilo.css">
+
+    <!-- Fonte e ícones -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="style.css">
+
+    <meta name="description" content="Site em homenagem à Sociedade Esportiva Palmeiras, contando sua história, títulos e a paixão da torcida.">
+</head>
+<body>
+    <header>
+        <h1>Sociedade Esportiva Palmeiras</h1>
+
+        <!-- Botão de menu para celular -->
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
+
+        <!-- Menu principal -->
+        <nav id="menu">
+            <ul>
+                <li><a href="#historia"><i class="fas fa-book"></i> História</a></li>
+                <li><a href="#titulos"><i class="fas fa-trophy"></i> Títulos</a></li>
+                <li><a href="#arena"><i class="fas fa-building"></i> Allianz Parque</a></li>
+                <li><a href="#torcida"><i class="fas fa-heart"></i> Torcida</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Banner principal -->
+        <section id="banner">
+            <img src="imagens/banner-palmeiras.jpg" alt="Time do Palmeiras comemorando">
+        </section>
+
+        <!-- História -->
+        <section id="historia" class="conteudo-secao">
+            <h2>📜 Nossa História: O Palestra se torna Palmeiras</h2>
+            <p>Fundado em <strong>26 de agosto de 1914</strong> por imigrantes italianos, o clube nasceu como <strong>Società Sportiva Palestra Italia</strong>. Em 1942, durante a Segunda Guerra Mundial, mudou seu nome para <strong>Sociedade Esportiva Palmeiras</strong>, reafirmando seu amor ao Brasil no episódio da <em>"Arrancada Heroica"</em>.</p>
+            <div class="imagem-container">
+                <img src="https://www.palmeiras.com.br/wp-content/uploads/2019/05/CampeaoDesde1920-sem-borda-1.jpg" alt="Momento histórico do Palmeiras">
+            </div>
+        </section>
+
+        <!-- Títulos -->
+        <section id="titulos" class="conteudo-secao fundo-verde">
+            <h2>🏆 Títulos e Glórias</h2>
+            <p>O Palmeiras é o <strong>Maior Campeão Nacional</strong>, com 12 títulos do Campeonato Brasileiro. Conquistas notáveis incluem:</p>
+            <ul>
+                <li><strong>Copa Libertadores da América</strong> (1999, 2020, 2021)</li>
+                <li><strong>Campeonato Brasileiro</strong> (12 títulos: 1960–2023)</li>
+                <li><strong>Copa do Brasil</strong> (4 títulos)</li>
+                <li><strong>Copa Rio Internacional</strong> (1951 – Reconhecido como Mundial)</li>
+            </ul>
+        </section>
+
+        <!-- Allianz Parque -->
+        <section id="arena" class="conteudo-secao">
+            <h2>🏟️ Allianz Parque: A Casa da Torcida</h2>
+            <p>Inaugurado em 2014 no mesmo local do antigo Estádio Palestra Itália, o <strong>Allianz Parque</strong> é uma arena moderna e símbolo da paixão alviverde.</p>
+            <div class="imagem-container">
+                <img src="file:///C:/Users/felip/Downloads/edbfcb35-76e4-4d31-a88f-9132e215c1fc.png" alt="Estádio Allianz Parque lotado">
+            </div>
+        </section>
+
+        <!-- Torcida -->
+        <section id="torcida" class="conteudo-secao fundo-verde">
+            <h2>💚 A Força da Família Palmeiras</h2>
+            <p>A torcida do Palmeiras, conhecida por <em>"Canta e Vibra"</em>, é uma das mais apaixonadas do país. O programa <strong>Avanti</strong> mostra a fidelidade da <strong>Família Palmeiras</strong> em apoiar o time sempre.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Site Não Oficial - Homenagem à Sociedade Esportiva Palmeiras</p>
+    </footer>
+
+    <!-- Script para abrir/fechar menu -->
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const menu = document.getElementById('menu');
+
+        menuToggle.addEventListener('click', () => {
+            menu.classList.toggle('ativo');
+        });
+    </script>
+</body>
+</html>

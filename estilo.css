@@ -1,0 +1,109 @@
+/* ===== Estilos gerais ===== */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+    color: #222;
+}
+
+/* ===== Cabeçalho e Menu ===== */
+header {
+    background: linear-gradient(90deg, #006437, #009e60);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+/* ===== Menu ===== */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 10px 18px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+nav a:hover {
+    background: #ffd700;
+    color: #004d26;
+    transform: scale(1.1);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* ===== Banner ===== */
+#banner img {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+}
+
+/* ===== Seções ===== */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.conteudo-secao {
+    background-color: #ffffff;
+    margin-top: 40px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    line-height: 1.6;
+}
+
+.fundo-verde {
+    background: #e4f7ec;
+}
+
+.conteudo-secao h2 {
+    color: #006437;
+    border-left: 6px solid #009e60;
+    padding-left: 10px;
+    font-size: 1.5rem;
+}
+
+/* ===== Imagens ===== */
+.imagem-container img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* ===== Rodapé ===== */
+footer {
+    background: #004d26;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    box-shadow: 0 -3px 8px rgba(0,0,0,0.1);
+}
+
